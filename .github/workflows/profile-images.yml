@@ -1,0 +1,55 @@
+name: Update profile images
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-images
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=A78BFA&border_color=30363D&border_radius=12&show_icons=true&hide_rank=true
+          path: dist/stats.svg
+          fail_on_error: "true"
+
+      - name: Generate languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=A78BFA&border_color=30363D&border_radius=12&layout=compact&langs_count=6
+          path: dist/top-langs.svg
+          fail_on_error: "true"
+
+      # Single-commit branch, so daily images never pile up in main's history.
+      - name: Publish to profile-animation branch
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s snake-light.svg && test -s snake-dark.svg && test -s stats.svg && test -s top-langs.svg
+          git init -q -b profile-animation
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- *.svg
+          git commit -q -m "chore: update profile images"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" profile-animation
