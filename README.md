@@ -18,7 +18,7 @@ I'm interested in the intersection of AI, real-time systems and backend architec
 My focus is reliable orchestration, low-latency interactions, maintainable services
 and measurable outcomes.
 
-- **Voice AI** — real-time speech, conversational turn-taking and speaker verification.
+- **Voice AI** — real-time speech and conversational turn-taking.
 - **Agentic AI** — decision-making, tool calling and workflow orchestration.
 - **Applied LLMs** — retrieval, context management, grounded responses and evaluation.
 - **System architecture** — API boundaries, deployment, reliability and observability.
@@ -35,6 +35,11 @@ and measurable outcomes.
 <img alt="Git" src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F97316">
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=60A5FA">
 </p>
+
+## / Selected work
+
+- **[Dashavani Studio](https://github.com/SHAYANKOURI9/DASHAVAANI-STUDIO)** — turns a verified news item into a
+  finished broadcast video in up to ten languages, with human approval of the script and the draft.
 
 ## / Currently exploring
 
