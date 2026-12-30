@@ -1,33 +1,53 @@
 <div align="center">
 
-# Hey, I'm Shayan Kouri.
+<h1>SHAYAN KOURI</h1>
 
-**AI Engineering · Voice AI · Agentic Systems**
+<p><strong>AI Engineering · Intelligent Systems · India</strong></p>
 
-Building intelligent systems that work beyond the demo.
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=64&lines=AI+Engineering+%7C+Voice+AI%3BAgentic+Systems+%7C+Backend+Architecture%3BBuild+with+intent.+Ship+with+evidence." alt="AI Engineering, Voice AI, Agentic Systems and Backend Architecture" width="640">
 
-<img alt="Voice AI" src="https://img.shields.io/badge/VOICE_AI-0369A1?style=for-the-badge">
-<img alt="Agentic systems" src="https://img.shields.io/badge/AGENTIC_SYSTEMS-047857?style=for-the-badge">
-<img alt="System design" src="https://img.shields.io/badge/SYSTEM_DESIGN-6D28D9?style=for-the-badge">
+<p>
+  <img alt="Voice AI" src="https://img.shields.io/badge/VOICE_AI-0369A1?style=for-the-badge">
+  <img alt="Agentic AI" src="https://img.shields.io/badge/AGENTIC_AI-047857?style=for-the-badge">
+  <img alt="System architecture" src="https://img.shields.io/badge/SYSTEM_ARCHITECTURE-6D28D9?style=for-the-badge">
+</p>
 
 </div>
 
-## / About
+I focus on building intelligent systems beyond the demo: real-time interactions,
+reliable orchestration, maintainable services and measurable outcomes.
 
-I'm interested in the intersection of AI, real-time systems and backend architecture.
-My focus is reliable orchestration, low-latency interactions, maintainable services
-and measurable outcomes.
+## / Engineering focus
 
-- **Voice AI** — real-time speech and conversational turn-taking.
-- **Agentic AI** — decision-making, tool calling and workflow orchestration.
-- **Applied LLMs** — retrieval, context management, grounded responses and evaluation.
-- **System architecture** — API boundaries, deployment, reliability and observability.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ Voice AI</h3>
+      Real-time speech pipelines, natural turn-taking, speaker verification and latency.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Agentic systems</h3>
+      Tool calling, configurable workflows, decision-making and evaluation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 Applied LLMs</h3>
+      Context management, retrieval, grounded responses and quality measurement.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ System architecture</h3>
+      Maintainable APIs, reliability, observability and deployment trade-offs.
+    </td>
+  </tr>
+</table>
 
 ## / Engineering toolkit
 
 <p>
 <img alt="Python" src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FFD43B">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00C7A7">
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=34D399">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=60A5FA">
 <img alt="Redis" src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF6B6B">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=38BDF8">
@@ -36,27 +56,28 @@ and measurable outcomes.
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=60A5FA">
 </p>
 
-## / Selected work
+## / Selected public work
 
 - **[Dashavani Studio](https://github.com/SHAYANKOURI9/DASHAVAANI-STUDIO)** — turns a verified news item into a
   finished broadcast video in up to ten languages, with human approval of the script and the draft.
 
-## / Currently exploring
-
-| Focus | What I want to solve |
-| --- | --- |
-| Real-time voice agents | Natural conversation with low response latency |
-| AI orchestration | Configurable, reusable decision-making and tool execution |
-| Retrieval systems | Reliable context and grounded answers |
-| Production readiness | Evaluation, testing, observability and deployment |
-
-## / Engineering principles
-
-- Design for the problem.
-- Measure what matters.
-- Keep systems maintainable.
-- Validate before claiming production readiness.
+## / GitHub activity
 
 <div align="center">
-<sub>Build with intent. Ship with evidence.</sub>
+  <a href="https://github.com/SHAYANKOURI9"><img width="48%" src="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/stats.svg" alt="Public GitHub account statistics"></a>
+  <a href="https://github.com/SHAYANKOURI9?tab=repositories"><img width="48%" src="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/top-langs.svg" alt="Languages in public repositories"></a>
+</div>
+
+<sub>Public activity and repository language composition; not a measure of skill.</sub>
+
+## / Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/snake-light.svg">
+  <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/snake-light.svg" width="100%">
+</picture>
+
+<div align="center">
+<sub>Design for the problem. Measure what matters. Validate before shipping.</sub>
 </div>
