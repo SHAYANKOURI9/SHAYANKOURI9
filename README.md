@@ -64,7 +64,6 @@ reliable orchestration, maintainable services and measurable outcomes.
 ## / GitHub activity
 
 <div align="center">
-  <a href="https://github.com/SHAYANKOURI9"><img width="48%" src="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/stats.svg" alt="Public GitHub account statistics"></a>
   <a href="https://github.com/SHAYANKOURI9?tab=repositories"><img width="48%" src="https://raw.githubusercontent.com/SHAYANKOURI9/SHAYANKOURI9/profile-animation/top-langs.svg" alt="Languages in public repositories"></a>
 </div>
 
